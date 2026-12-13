@@ -129,7 +129,7 @@ template <int W> struct SwarWalled {
   }
 };
 template <int W> __attribute__((noinline)) SolList runSwar(int n, bool tr, const std::vector<std::string>& g) { return SwarWalled<W>(n, tr, g).run(); }
-}
+}  
 SolList solveWalled(int n, const std::vector<std::string>& grid) {
   if (n <= 0 || n > 12 || int(grid.size()) != n) return {};
   int freeC = 0; for (int r = 0; r < n; ++r) for (int c = 0; c < n; ++c) freeC += (grid[r][c] == '.');

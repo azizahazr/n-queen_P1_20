@@ -128,7 +128,7 @@ template <int N> struct StripHoles {
   }
 };
 template <int N> __attribute__((noinline)) Res runSH(const std::vector<std::string>& g) { StripHoles<N> s; return s.run(g); }
-}
+}  
 std::vector<std::vector<int>> solveHoles(int n, const std::vector<std::string>& grid) {
   if (n <= 0 || int(grid.size()) < n) return {};
   if (n == 1) return grid[0][0] == 'H' ? Res{} : Res{{0}};

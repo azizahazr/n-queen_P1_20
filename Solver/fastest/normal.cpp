@@ -117,7 +117,7 @@ template <int N> struct StripNormal {
   }
 };
 template <int N> __attribute__((noinline)) Res runStrip() { StripNormal<N> s; return s.run(); }
-}
+}  
 std::vector<std::vector<int>> solveNQueens(int n) {
   switch (n) {
     case 1: return {{0}}; case 4: return runSmall<4>(); case 5: return runSmall<5>(); case 6: return runSmall<6>();
